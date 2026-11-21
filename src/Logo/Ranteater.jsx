@@ -1,6 +1,6 @@
 import React from 'react'
 
-const Ranteater = ({ fill = {}, w = 45, h = 45, title = 'Ranteater' }) => (
+const Ranteater = ({ fill = {}, w = 45, h = 45, title = 'Ranteater', idPrefix = 'svg-logo-ranteater' }) => (
     <svg
         style={fill}
         role="img"
@@ -11,7 +11,7 @@ const Ranteater = ({ fill = {}, w = 45, h = 45, title = 'Ranteater' }) => (
         preserveAspectRatio="xMidYMid meet">
         <title>{title}</title>
         <defs>
-            <clipPath id="svg-logo-ranteater-disc-clip">
+            <clipPath id={`${idPrefix}-disc-clip`}>
                 <ellipse cx="168" cy="166.5" rx="162" ry="162" />
             </clipPath>
         </defs>
@@ -33,7 +33,7 @@ const Ranteater = ({ fill = {}, w = 45, h = 45, title = 'Ranteater' }) => (
                 stroke="var(--svg-logo-ranteater-stroke, #252b36)"
                 strokeWidth="1"
             />
-            <g clipPath="url(#svg-logo-ranteater-disc-clip)">
+            <g clipPath={`url(#${idPrefix}-disc-clip)`}>
                 <path
                     fill="var(--svg-logo-ranteater-dark, #060b0f)"
                     d="M -8 342 L -8 186 C 18 223 35 267 60 287 C 64 268 72 249 85 232 C 108 204 141 190 176 190 C 216 190 255 203 296 231 L 350 231 L 350 342 Z"

@@ -8,7 +8,7 @@ A lightweight, tree-shakeable React library of curated SVG brand logos. It is de
 npm install @techbykyle/svg-logo
 ```
 
-React 17 or newer is required.
+React 18 or newer is required.
 
 ## Recommended usage
 
@@ -84,7 +84,7 @@ Monochrome icons inherit `currentColor` by default:
 <Grok size={28} style={{ color: '#111' }} />
 ```
 
-`Anthropic`, `ClaudeCodeMonochrome`, `GitHubCopilot`, and `OpenCodeMonochrome` are monochrome and inherit `currentColor`. `ClaudeCode` retains Anthropic's official Clay fill, while `OpenCode` retains the fixed colors from its official app icon. `XAI` preserves the official black-on-white squared treatment. `XAISquareTransparent` keeps the official black symbol and clipping geometry while omitting only the visible white square background; both xAI exports remain fixed-color.
+`Anthropic`, `Antigravity`, `ClaudeCodeMonochrome`, `GitHubCopilot`, and `OpenCodeMonochrome` are monochrome and inherit `currentColor`. `ClaudeCode` retains Anthropic's official Clay fill, while `OpenCode` retains the fixed colors from its official app icon. `AntigravityColor` and `Swift` retain their official fixed colors. `XAI` preserves the official black-on-white squared treatment. `XAISquareTransparent` keeps the official black symbol and clipping geometry while omitting only the visible white square background; both xAI exports remain fixed-color.
 
 `Ranteater` uses a square view box and a flattened, gradient-free palette. The palette can be adjusted without changing the component:
 
@@ -133,6 +133,8 @@ Raw metadata is available at `@techbykyle/svg-logo/metadata.json`. Every icon co
 | `ACP` | `acp` | logo | monochrome | unknown |
 | `Amazon` | `amazon` | logo | monochrome | trademark |
 | `Anthropic` | `anthropic` | logomark | monochrome | trademark |
+| `Antigravity` | `antigravity` | logomark | monochrome | trademark |
+| `AntigravityColor` | `antigravity-color` | logomark | fixed-color | trademark |
 | `Apple` | `apple` | logo | monochrome | trademark |
 | `Aqara` | `aqara` | logo | monochrome | trademark |
 | `ArchLinux` | `arch-linux` | logomark | monochrome | trademark |
@@ -176,6 +178,7 @@ Raw metadata is available at `@techbykyle/svg-logo/metadata.json`. Every icon co
 | `Reolink` | `reolink` | logo | monochrome | trademark |
 | `Samsung` | `samsung` | logo | monochrome | trademark |
 | `Shelly` | `shelly` | logo | monochrome | trademark |
+| `Swift` | `swift` | logomark | fixed-color | trademark |
 | `Ubiquiti` | `ubiquiti` | logo | monochrome | trademark |
 | `Ubuntu` | `ubuntu` | logomark | monochrome | trademark |
 | `VsCode` | `visual-studio-code` | logo | monochrome | trademark |
@@ -217,6 +220,23 @@ import Forgejo from '@techbykyle/svg-logo/icons/Forgejo'
 <Forgejo size={24} title="Forgejo" />
 ```
 
+`Antigravity` and `AntigravityColor` use the official Google Antigravity press-kit icon on its original 180×180 canvas. `Antigravity` is the one-colour mark and inherits `currentColor`; `AntigravityColor` retains the official full-colour artwork and does not recolour. Both support named imports, the `@techbykyle/svg-logo/icons/Antigravity` and `@techbykyle/svg-logo/icons/AntigravityColor` subpaths, and `LoadLogo` with `iconPath="Antigravity"` or `iconPath="antigravity-color"`:
+
+```jsx
+import { Antigravity, AntigravityColor } from '@techbykyle/svg-logo'
+
+<Antigravity size={24} title="Google Antigravity" />
+<AntigravityColor size={24} title="Google Antigravity" />
+```
+
+`Swift` is Apple's official orange-tile Swift logo, unmodified and fixed-colour (`#f05138` tile, white bird); it never inherits `currentColor`. Apple's [Swift Logo Guidelines](https://developer.apple.com/swift/resources/) permit its use only by educators and publishers in course materials and technical publications, and by Apple Developer Program members to promote Swift in their apps. Apple may withdraw permission at any time. Do not alter, recolour, or crop the artwork, do not use the bird alone, keep it at least 30 px tall, and credit it with "The Swift logo is a trademark of Apple Inc.":
+
+```jsx
+import Swift from '@techbykyle/svg-logo/icons/Swift'
+
+<Swift size={48} title="Swift" />
+```
+
 `Grok` is the standalone mark. The full supplied mark is exported with the exact requested name `GrokKFull`.
 
 `Ubuntu` and `Canonical` use the same official standalone Ubuntu Circle of Friends geometry on a transparent square canvas, without the extended orange tag or wordmark. Both inherit `currentColor`. `Canonical` is a package-provided identifier for the Ubuntu mark, not Canonical's separate corporate wordmark.
@@ -250,6 +270,10 @@ npm pack --dry-run
 Generated `dist` output is intentionally ignored by Git. `prepack` rebuilds and validates it before npm publication, preventing stale generated files from being published.
 
 The committed consumer tests pack the library and exercise clean ESM, CommonJS, per-icon subpath, server-rendering, MUI-compatible title forwarding, and declaration consumers. No CI workflow is included.
+
+## Version 0.4 migration
+
+Version 0.4 requires React 18 or newer; React 17 is no longer supported. Icons that use internal SVG definitions (masks, filters, and clip paths) now generate their element IDs per instance with `React.useId`, so rendering the same icon several times on one page no longer produces duplicate IDs. The generated IDs are stable across server rendering and hydration. If a page hosts several independent React roots, give each root a distinct `identifierPrefix` (see React's `createRoot` and `hydrateRoot` options) so IDs stay unique across roots. The public component API is unchanged.
 
 ## Version 0.2 migration
 

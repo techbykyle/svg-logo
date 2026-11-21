@@ -38,6 +38,30 @@
       "variant": "logomark"
     },
     {
+      "exportName": "Antigravity",
+      "fileName": "Antigravity",
+      "slug": "antigravity",
+      "title": "Google Antigravity",
+      "source": "Google Antigravity press kit — antigravity-icon__one-color.svg; original 180×180 view box and path retained, inheriting currentColor",
+      "sourceUrl": "https://antigravity.google/assets/image/brand/antigravity-icon__one-color.svg",
+      "guidelinesUrl": "https://antigravity.google/press",
+      "assetLicense": "trademark",
+      "colorMode": "monochrome",
+      "variant": "logomark"
+    },
+    {
+      "exportName": "AntigravityColor",
+      "fileName": "AntigravityColor",
+      "slug": "antigravity-color",
+      "title": "Google Antigravity",
+      "source": "Google Antigravity press kit — antigravity-icon__full-color.svg; original 180×180 view box, geometry, masks, blurs, and colors retained",
+      "sourceUrl": "https://antigravity.google/assets/image/brand/antigravity-icon__full-color.svg",
+      "guidelinesUrl": "https://antigravity.google/press",
+      "assetLicense": "trademark",
+      "colorMode": "fixed-color",
+      "variant": "logomark"
+    },
+    {
       "exportName": "Apple",
       "fileName": "Apple",
       "slug": "apple",
@@ -552,6 +576,18 @@
       "assetLicense": "trademark",
       "colorMode": "monochrome",
       "variant": "logo"
+    },
+    {
+      "exportName": "Swift",
+      "fileName": "Swift",
+      "slug": "swift",
+      "title": "Swift",
+      "source": "Apple Developer Swift logo — swift_logo_color.svg from the official Swift logo kit; original view box, paths, and fixed colors retained",
+      "sourceUrl": "https://developer.apple.com/swift/resources/images/swift_logo_color.svg",
+      "guidelinesUrl": "https://developer.apple.com/swift/resources/",
+      "assetLicense": "trademark",
+      "colorMode": "fixed-color",
+      "variant": "logomark"
     },
     {
       "exportName": "Ubiquiti",

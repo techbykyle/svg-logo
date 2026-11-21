@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import React from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
-import LoadLogo, { Grok, GrokKFull, Ranteater } from '@techbykyle/svg-logo'
+import LoadLogo, { Grok, GrokKFull, Ranteater, logoNames } from '@techbykyle/svg-logo'
 
 const semantic = renderToStaticMarkup(
     React.createElement(Grok, {
@@ -61,3 +61,28 @@ const dynamic = renderToStaticMarkup(
 assert.match(dynamic, /width="18"/)
 assert.match(dynamic, /<title>Grok dynamic<\/title>/)
 assert.equal(renderToStaticMarkup(React.createElement(LoadLogo, { iconPath: 'missing' })), '')
+
+// Every icon rendered twice in one tree must produce page-unique SVG IDs, and
+// each url(#...) / href="#..." reference must resolve within its own <svg>.
+const repeated = renderToStaticMarkup(
+    React.createElement(
+        'div',
+        null,
+        ...logoNames.flatMap((name) => [
+            React.createElement(LoadLogo, { key: `${name}-a`, iconPath: name }),
+            React.createElement(LoadLogo, { key: `${name}-b`, iconPath: name })
+        ])
+    )
+)
+const pageIds = [...repeated.matchAll(/\sid="([^"]+)"/g)].map((match) => match[1])
+assert.ok(pageIds.length > 0, 'Expected at least one icon with internal SVG IDs')
+assert.equal(new Set(pageIds).size, pageIds.length, `Duplicate SVG IDs: ${pageIds.join(', ')}`)
+for (const svg of repeated.split('<svg').slice(1)) {
+    const localIds = new Set([...svg.matchAll(/\sid="([^"]+)"/g)].map((match) => match[1]))
+    for (const [, reference] of svg.matchAll(/(?:url\(#|href="#)([^)"]+)/g)) {
+        assert.ok(localIds.has(reference), `Unresolved local SVG reference: #${reference}`)
+    }
+    for (const id of localIds) {
+        assert.match(id, /^[A-Za-z][A-Za-z0-9_-]*$/, `SVG ID is not selector-safe: ${id}`)
+    }
+}

@@ -62,7 +62,10 @@ assert(
 
 assert(packageJson.private !== true, 'The package is marked private and cannot be published')
 assert(packageJson.sideEffects === false, 'sideEffects must remain false for tree-shaking')
-assert(packageJson.peerDependencies.react === '>=17.0.0', 'React peer dependency must remain >=17.0.0')
+assert(
+    packageJson.peerDependencies.react === '>=18.0.0',
+    'React peer dependency must remain >=18.0.0 (the runtime requires React.useId)'
+)
 assert(
     packageJson.scripts.build === 'node build.js && node scripts/build-types.js',
     'The build must generate runtime output followed by dual-module declarations'
@@ -126,6 +129,26 @@ for (const requiredFile of [
     'dist/esm/runtime.js'
 ]) {
     assertFile(requiredFile)
+}
+
+// Internal SVG IDs must come from the per-instance idPrefix supplied by the
+// runtime. Hard-coded IDs collide when an icon renders more than once per page.
+for (const icon of icons) {
+    const source = fs.readFileSync(path.join(rootDir, 'src', 'Logo', `${icon.fileName}.jsx`), 'utf8')
+    assert(
+        !/\bid="/.test(source),
+        `${icon.fileName}.jsx has a static id attribute; build it from idPrefix instead`
+    )
+    assert(
+        !/(?:url\(|href=["{`]*)#(?!\$\{idPrefix\})/.test(source),
+        `${icon.fileName}.jsx references a static fragment ID; build it from idPrefix instead`
+    )
+    if (/\bid=\{/.test(source)) {
+        assert(
+            /\bidPrefix\s*=\s*'svg-logo-[a-z0-9-]+'/.test(source),
+            `${icon.fileName}.jsx uses generated IDs but does not declare an idPrefix default`
+        )
+    }
 }
 
 for (const icon of icons) {

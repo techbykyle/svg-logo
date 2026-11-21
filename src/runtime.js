@@ -53,8 +53,18 @@ function scaleDimension(value, factor) {
     return `${Number(match[1]) * factor}${match[2]}`
 }
 
+// React's useId format varies by version (":r0:", "«r0»", "_r_0_"). Strip
+// characters that are awkward in SVG url(#...) references and CSS selectors.
+// The result is deterministic, so server and client markup still match.
+function toSvgIdPrefix(slug, reactId) {
+    return `svg-logo-${slug}-${reactId.replace(/[^A-Za-z0-9_-]/g, '')}`
+}
+
 export function createLogoComponent(RawLogo, metadata) {
     const Logo = React.forwardRef(function LogoComponent(props = {}, ref) {
+        // Per-instance prefix for internal mask, filter, and clipPath IDs, so
+        // repeated icons on one page never resolve each other's definitions.
+        const idPrefix = toSvgIdPrefix(metadata.slug, React.useId())
         const {
             size,
             width,
@@ -105,7 +115,8 @@ export function createLogoComponent(RawLogo, metadata) {
             w: resolvedWidth,
             h: resolvedHeight,
             fill: {},
-            title: ''
+            title: '',
+            idPrefix
         })
 
         if (!React.isValidElement(rawElement) || rawElement.type !== 'svg') {

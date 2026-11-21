@@ -26,6 +26,22 @@ The `Git` component uses Jason Long’s standalone Git logomark under CC BY 3.0.
 
 `Windows11` uses the four-pane Windows 11 path from Simple Icons 9.21.0 with a fixed blue fill (`#0078D4`). [Windows 11 source SVG](https://github.com/simple-icons/simple-icons/blob/9.21.0/icons/windows11.svg)
 
+## Newly added in 0.4.0
+
+| Export | Source basis | Treatment | Classification |
+| --- | --- | --- | --- |
+| `Antigravity` | [Google Antigravity press kit `antigravity-icon__one-color.svg`](https://antigravity.google/assets/image/brand/antigravity-icon__one-color.svg) | Original 180×180 view box and single path retained exactly; the fixed `#202124` fill is replaced by inherited `currentColor`. | `trademark` |
+| `AntigravityColor` | [Google Antigravity press kit `antigravity-icon__full-color.svg`](https://antigravity.google/assets/image/brand/antigravity-icon__full-color.svg) | Original 180×180 view box, paths, ellipses, mask, blur filters, and colors retained exactly. Attribute syntax is converted to JSX, and mask and filter IDs are generated per instance so repeated icons on a page do not collide. | `trademark` |
+| `Swift` | [Apple Developer `swift_logo_color.svg`](https://developer.apple.com/swift/resources/images/swift_logo_color.svg), from the official [Swift logo kit](https://developer.apple.com/swift/resources/) | Original view box, tile path, bird path, and fixed colors (`#f05138`, `#fff`) retained exactly; only the Illustrator `enable-background` attribute is dropped. | `trademark` |
+
+Google publishes the Antigravity icons on its [press page](https://antigravity.google/press) and lists no separate brand-usage terms; treat them as identification assets only. Antigravity and Google are trademarks of Google LLC.
+
+Apple's [Swift Logo Guidelines](https://developer.apple.com/swift/resources/) permit the logo only for educators and publishers (course materials and technical publications) and Apple Developer Program members (materials promoting Swift in their apps), and Apple may withdraw that permission at any time. Use only unmodified Apple artwork scaled proportionally: do not recolour it, do not use the bird without its tile, do not add ™ or ®, keep it at least 30 px tall with clear space of a quarter of its height, and do not imply Apple affiliation. Credit it with "The Swift logo is a trademark of Apple Inc." Apple's black and white tile variants are not included because rendering them from the fixed-colour tile would require modifying the artwork.
+
+### Apple platform logos not included
+
+`macOS`, `Mac`, `iOS`, `iPhone`, and `iPad` icons are intentionally absent. Apple publishes no logo artwork for macOS or iOS. The [Mac logo](https://developer.apple.com/licensing-trademarks/mac-logo/) requires a signed, non-transferable Mac Logo Trademark License Agreement, and Apple's iPhone and iPad compatibility icons are limited to authorized licensees. Neither can be redistributed in an open-source package. SF Symbols and Apple product imagery are likewise not permitted for this use.
+
 ## Newly added in 0.3.3
 
 | Export | Source basis | Treatment | Classification |

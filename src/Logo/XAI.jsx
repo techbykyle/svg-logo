@@ -1,6 +1,6 @@
 import React from 'react'
 
-const XAI = ({ fill = {}, w = 45, h = 45, title = 'xAI' }) => (
+const XAI = ({ fill = {}, w = 45, h = 45, title = 'xAI', idPrefix = 'svg-logo-xai' }) => (
     <svg
         style={fill}
         role="img"
@@ -11,7 +11,7 @@ const XAI = ({ fill = {}, w = 45, h = 45, title = 'xAI' }) => (
         height={h}
         preserveAspectRatio="xMidYMid meet">
         <title>{title}</title>
-        <g clipPath="url(#clip0_2001_659)">
+        <g clipPath={`url(#${idPrefix}-clip)`}>
             <rect width="600" height="600" fill="white" />
             <path d="M900.551 99.7843C804.619 107.606 427.549 154.353 166.092 417.192H69.0684L79.9091 406.388C134.623 353.529 376.727 129.506 900.551 99.4932V99.7843Z" fill="black" />
             <path d="M572.178 417.192H496.133L346.301 308.126C360.108 299.443 374.004 291.173 387.943 283.297L572.178 417.192Z" fill="black" />
@@ -19,7 +19,7 @@ const XAI = ({ fill = {}, w = 45, h = 45, title = 'xAI' }) => (
             <path d="M173.984 216.084L232.598 258.681C218.01 267.271 204.357 275.774 191.613 284.091L98.0385 216.047L173.984 216.084Z" fill="black" />
         </g>
         <defs>
-            <clipPath id="clip0_2001_659">
+            <clipPath id={`${idPrefix}-clip`}>
                 <rect width="600" height="600" fill="white" />
             </clipPath>
         </defs>
