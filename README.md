@@ -144,6 +144,7 @@ Raw metadata is available at `@techbykyle/svg-logo/metadata.json`. Every icon co
 | `ClaudeCode` | `claude-code` | logomark | fixed-color | trademark |
 | `ClaudeCodeMonochrome` | `claude-code-monochrome` | logomark | monochrome | trademark |
 | `Debian` | `debian` | logomark | monochrome | open-source |
+| `Docker` | `docker` | logomark | monochrome | trademark |
 | `Fedora` | `fedora` | logomark | monochrome | trademark |
 | `Forgejo` | `forgejo` | logomark | monochrome | open-source |
 | `Git` | `git` | logomark | monochrome | open-source |
@@ -155,8 +156,10 @@ Raw metadata is available at `@techbykyle/svg-logo/metadata.json`. Every icon co
 | `Google` | `google` | logo | monochrome | trademark |
 | `Grok` | `grok` | logomark | monochrome | trademark |
 | `GrokKFull` | `grok-full` | combination-mark | monochrome | trademark |
+| `Helm` | `helm` | logo | monochrome | trademark |
 | `HomeAssistant` | `home-assistant` | logo | monochrome | trademark |
 | `HomeDepot` | `home-depot` | logo | duotone | trademark |
+| `Kubernetes` | `kubernetes` | logomark | monochrome | trademark |
 | `LinkedIn` | `linkedin` | logo | monochrome | trademark |
 | `Linux` | `linux` | logomark | monochrome | trademark |
 | `LinuxMint` | `linux-mint` | logomark | monochrome | trademark |

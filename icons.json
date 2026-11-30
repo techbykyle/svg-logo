@@ -170,6 +170,18 @@
       "variant": "logomark"
     },
     {
+      "exportName": "Docker",
+      "fileName": "Docker",
+      "slug": "docker",
+      "title": "Docker",
+      "source": "Docker November 2026 brand guidelines — standalone SVG symbol",
+      "sourceUrl": "https://www.docker.com/company/newsroom/media-resources/#logo",
+      "guidelinesUrl": "https://www.docker.com/company/newsroom/media-resources/",
+      "assetLicense": "trademark",
+      "colorMode": "monochrome",
+      "variant": "logomark"
+    },
+    {
       "exportName": "Fedora",
       "fileName": "Fedora",
       "slug": "fedora",
@@ -302,6 +314,18 @@
       "variant": "combination-mark"
     },
     {
+      "exportName": "Helm",
+      "fileName": "Helm",
+      "slug": "helm",
+      "title": "Helm",
+      "source": "CNCF artwork — helm-icon-black.svg; original view box and six paths retained, inheriting currentColor",
+      "sourceUrl": "https://raw.githubusercontent.com/cncf/artwork/main/projects/helm/icon/black/helm-icon-black.svg",
+      "guidelinesUrl": "https://docs.helm.sh/community/art/",
+      "assetLicense": "trademark",
+      "colorMode": "monochrome",
+      "variant": "logo"
+    },
+    {
       "exportName": "HomeAssistant",
       "fileName": "HomeAssistant",
       "slug": "home-assistant",
@@ -324,6 +348,18 @@
       "assetLicense": "trademark",
       "colorMode": "duotone",
       "variant": "logo"
+    },
+    {
+      "exportName": "Kubernetes",
+      "fileName": "Kubernetes",
+      "slug": "kubernetes",
+      "title": "Kubernetes",
+      "source": "CNCF artwork — kubernetes-icon-black.svg; original view box and both paths retained, inheriting currentColor",
+      "sourceUrl": "https://raw.githubusercontent.com/cncf/artwork/main/projects/kubernetes/icon/black/kubernetes-icon-black.svg",
+      "guidelinesUrl": "https://www.linuxfoundation.org/trademark-usage/",
+      "assetLicense": "trademark",
+      "colorMode": "monochrome",
+      "variant": "logomark"
     },
     {
       "exportName": "LinkedIn",
