@@ -132,6 +132,7 @@ Raw metadata is available at `@techbykyle/svg-logo/metadata.json`. Every icon co
 | --- | --- | --- | --- | --- |
 | `ACP` | `acp` | logo | monochrome | unknown |
 | `Amazon` | `amazon` | logo | monochrome | trademark |
+| `Android` | `android` | logomark | fixed-color | open-source |
 | `Anthropic` | `anthropic` | logomark | monochrome | trademark |
 | `Antigravity` | `antigravity` | logomark | monochrome | trademark |
 | `AntigravityColor` | `antigravity-color` | logomark | fixed-color | trademark |

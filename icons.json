@@ -26,6 +26,18 @@
       "variant": "logo"
     },
     {
+      "exportName": "Android",
+      "fileName": "Android",
+      "slug": "android",
+      "title": "Android",
+      "source": "Google Android Developers — android-head_flat.svg (CC BY 3.0); original canvas dimensions, paths, and colors retained",
+      "sourceUrl": "https://developer.android.com/static/images/brand/android-head_flat.svg",
+      "guidelinesUrl": "https://developer.android.com/distribute/marketing-tools/brand-guidelines#android_robot",
+      "assetLicense": "open-source",
+      "colorMode": "fixed-color",
+      "variant": "logomark"
+    },
+    {
       "exportName": "Anthropic",
       "fileName": "Anthropic",
       "slug": "anthropic",

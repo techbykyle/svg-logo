@@ -8,6 +8,12 @@ Records classified as `trademark` should be treated as identification assets bel
 
 Records classified as `project-owned` identify artwork controlled by the package maintainer or the named project. Their inclusion does not transfer ownership or create a separate trademark license.
 
+## Android
+
+The `Android` component uses Google's flat robot SVG and preserves its 152×89 canvas, clipping boundary, paths, and colors. The component adds a view box for scaling and gives each clip path an instance-specific ID. Android is a trademark of Google LLC. [Android source SVG](https://developer.android.com/static/images/brand/android-head_flat.svg) · [Android brand guidelines](https://developer.android.com/distribute/marketing-tools/brand-guidelines#android_robot)
+
+> The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the [Creative Commons 3.0 Attribution License](https://creativecommons.org/licenses/by/3.0/).
+
 ## Bitbucket
 
 The `Bitbucket` component uses [Simple Icons `bitbucket.svg`](https://github.com/simple-icons/simple-icons/blob/521c96fd04b0ea93034db8715eda5a4de27a58bb/icons/bitbucket.svg), retaining its original 24×24 view box and single vector path on a transparent canvas and inheriting `currentColor`. Simple Icons distributes its contribution under [CC0 1.0 Universal](https://github.com/simple-icons/simple-icons/blob/521c96fd04b0ea93034db8715eda5a4de27a58bb/LICENSE.md). The Bitbucket name and logo remain Atlassian trademarks, subject to [Atlassian's trademark guidelines](https://www.atlassian.com/legal/trademark); the package code's MIT License does not grant rights to those marks.
