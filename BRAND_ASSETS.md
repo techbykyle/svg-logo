@@ -56,6 +56,10 @@ The `Longhorn` component uses CNCF’s official standalone black icon for Longho
 
 `Windows11` uses the four-pane Windows 11 path from Simple Icons 9.21.0 with a fixed blue fill (`#0078D4`). [Windows 11 source SVG](https://github.com/simple-icons/simple-icons/blob/9.21.0/icons/windows11.svg)
 
+## Microsoft Store
+
+The `MicrosoftStore` component uses Microsoft's standalone shopping bag from its developer site. It preserves the original 48×49 view box, geometry, colors, gradients, and effects, with instance-specific IDs for SVG definitions. [Microsoft Store source SVG](https://developer.microsoft.com/_devcom/images/views/microsoft-store/logo/store-dark.svg) · [Microsoft Trademark and Brand Guidelines](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks)
+
 ## PostgreSQL
 
 The `PostgreSQL` component preserves the official three-color Slonik elephant’s original view box, vector paths, and blue, white, and black artwork. PostgreSQL and the Slonik logo are registered trademarks of the PostgreSQL Community Association of Canada. [PostgreSQL source SVG](https://wiki.postgresql.org/images/a/a4/PostgreSQL_logo.3colors.svg) · [PostgreSQL trademark policy](https://www.postgresql.org/about/policies/trademarks/)

@@ -170,6 +170,7 @@ Raw metadata is available at `@techbykyle/svg-logo/metadata.json`. Every icon co
 | `Manjaro` | `manjaro` | logomark | monochrome | trademark |
 | `Microsoft` | `microsoft` | logo | monochrome | trademark |
 | `MicrosoftColor` | `microsoft-color` | logomark | fixed-color | trademark |
+| `MicrosoftStore` | `microsoft-store` | logomark | fixed-color | trademark |
 | `Mqtt` | `mqtt` | logo | monochrome | trademark |
 | `MSI` | `msi` | logo | monochrome | trademark |
 | `Netgate` | `netgate` | logo | duotone | trademark |

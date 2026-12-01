@@ -482,6 +482,18 @@
       "variant": "logomark"
     },
     {
+      "exportName": "MicrosoftStore",
+      "fileName": "MicrosoftStore",
+      "slug": "microsoft-store",
+      "title": "Microsoft Store",
+      "source": "Microsoft Developer — store-dark.svg shopping-bag icon; original view box, geometry, colors, and effects retained",
+      "sourceUrl": "https://developer.microsoft.com/_devcom/images/views/microsoft-store/logo/store-dark.svg",
+      "guidelinesUrl": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+      "assetLicense": "trademark",
+      "colorMode": "fixed-color",
+      "variant": "logomark"
+    },
+    {
       "exportName": "Mqtt",
       "fileName": "Mqtt",
       "slug": "mqtt",
