@@ -278,6 +278,18 @@
       "variant": "logo"
     },
     {
+      "exportName": "Go",
+      "fileName": "Go",
+      "slug": "go",
+      "title": "Go",
+      "source": "Go project website — go-logo-blue.svg; original view box, paths, and blue fill retained",
+      "sourceUrl": "https://go.dev/images/go-logo-blue.svg",
+      "guidelinesUrl": "https://go.dev/brand",
+      "assetLicense": "trademark",
+      "colorMode": "fixed-color",
+      "variant": "wordmark"
+    },
+    {
       "exportName": "Google",
       "fileName": "Google",
       "slug": "google",
@@ -393,6 +405,18 @@
       "source": "Simple Icons Linux Mint icon — linuxmint.svg",
       "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/linuxmint.svg",
       "guidelinesUrl": null,
+      "assetLicense": "trademark",
+      "colorMode": "monochrome",
+      "variant": "logomark"
+    },
+    {
+      "exportName": "Longhorn",
+      "fileName": "Longhorn",
+      "slug": "longhorn",
+      "title": "Longhorn",
+      "source": "CNCF artwork — longhorn-icon-black.svg; original view box and both paths retained, inheriting currentColor",
+      "sourceUrl": "https://raw.githubusercontent.com/cncf/artwork/main/projects/longhorn/icon/black/longhorn-icon-black.svg",
+      "guidelinesUrl": "https://www.linuxfoundation.org/trademark-usage/",
       "assetLicense": "trademark",
       "colorMode": "monochrome",
       "variant": "logomark"
@@ -563,6 +587,18 @@
       "guidelinesUrl": null,
       "assetLicense": "trademark",
       "colorMode": "monochrome",
+      "variant": "logomark"
+    },
+    {
+      "exportName": "PostgreSQL",
+      "fileName": "PostgreSQL",
+      "slug": "postgresql",
+      "title": "PostgreSQL",
+      "source": "PostgreSQL wiki — official three-color Slonik SVG; original view box, paths, fills, and strokes retained",
+      "sourceUrl": "https://wiki.postgresql.org/images/a/a4/PostgreSQL_logo.3colors.svg",
+      "guidelinesUrl": "https://www.postgresql.org/about/policies/trademarks/",
+      "assetLicense": "trademark",
+      "colorMode": "fixed-color",
       "variant": "logomark"
     },
     {

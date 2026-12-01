@@ -24,6 +24,10 @@ The `Forgejo` component uses the [official monochrome SVG](https://codeberg.org/
 
 The `Git` component uses Jason Long’s standalone Git logomark under CC BY 3.0. It preserves the original view box, path, and transform, and inherits `currentColor` in place of the fixed fill. [Git logo downloads](https://git-scm.com/community/logos) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) · [Git trademark policy](https://git-scm.com/about/trademark)
 
+## Go
+
+The `Go` component preserves the official blue wordmark’s original `0 0 207 78` view box, five vector paths, and fixed `#00acd7` fill. The Go name and logo are Google trademarks. [Go source SVG](https://go.dev/images/go-logo-blue.svg) · [Go trademark usage guidelines](https://go.dev/brand)
+
 ## Helm
 
 The `Helm` component retains the official black wheel logo’s original 500×500 view box and all six paths, including the lettering, and inherits `currentColor`. CNCF distributes the artwork under the Linux Foundation’s trademark usage guidelines. [CNCF source SVG](https://raw.githubusercontent.com/cncf/artwork/main/projects/helm/icon/black/helm-icon-black.svg) · [Helm styleguide](https://docs.helm.sh/community/art/) · [CNCF artwork terms](https://github.com/cncf/artwork/blob/main/LICENSE.md)
@@ -32,11 +36,19 @@ The `Helm` component retains the official black wheel logo’s original 500×500
 
 The `Kubernetes` component uses the official black wheel mark from CNCF. It retains the original view box and both vector paths and inherits `currentColor`. [CNCF source SVG](https://raw.githubusercontent.com/cncf/artwork/main/projects/kubernetes/icon/black/kubernetes-icon-black.svg) · [Linux Foundation trademark usage guidelines](https://www.linuxfoundation.org/trademark-usage/)
 
+## Longhorn
+
+The `Longhorn` component uses CNCF’s official standalone black icon for Longhorn, the Kubernetes storage project. It preserves the original view box and both vector paths and inherits `currentColor`. [CNCF source SVG](https://raw.githubusercontent.com/cncf/artwork/main/projects/longhorn/icon/black/longhorn-icon-black.svg) · [Linux Foundation trademark usage guidelines](https://www.linuxfoundation.org/trademark-usage/)
+
 ## Microsoft and Windows 11
 
 `MicrosoftColor` uses the four colored squares from Microsoft's 21×21 symbol. [Microsoft identity platform artwork](https://learn.microsoft.com/en-us/entra/identity-platform/howto-add-branding-in-apps)
 
 `Windows11` uses the four-pane Windows 11 path from Simple Icons 9.21.0 with a fixed blue fill (`#0078D4`). [Windows 11 source SVG](https://github.com/simple-icons/simple-icons/blob/9.21.0/icons/windows11.svg)
+
+## PostgreSQL
+
+The `PostgreSQL` component preserves the official three-color Slonik elephant’s original view box, vector paths, and blue, white, and black artwork. PostgreSQL and the Slonik logo are registered trademarks of the PostgreSQL Community Association of Canada. [PostgreSQL source SVG](https://wiki.postgresql.org/images/a/a4/PostgreSQL_logo.3colors.svg) · [PostgreSQL trademark policy](https://www.postgresql.org/about/policies/trademarks/)
 
 ## Newly added in 0.4.0
 

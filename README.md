@@ -153,6 +153,7 @@ Raw metadata is available at `@techbykyle/svg-logo/metadata.json`. Every icon co
 | `GitHubCopilot` | `github-copilot` | logomark | monochrome | trademark |
 | `GitLab` | `gitlab` | logo | monochrome | trademark |
 | `GLiNet` | `glinet` | logo | monochrome | trademark |
+| `Go` | `go` | wordmark | fixed-color | trademark |
 | `Google` | `google` | logo | monochrome | trademark |
 | `Grok` | `grok` | logomark | monochrome | trademark |
 | `GrokKFull` | `grok-full` | combination-mark | monochrome | trademark |
@@ -163,6 +164,7 @@ Raw metadata is available at `@techbykyle/svg-logo/metadata.json`. Every icon co
 | `LinkedIn` | `linkedin` | logo | monochrome | trademark |
 | `Linux` | `linux` | logomark | monochrome | trademark |
 | `LinuxMint` | `linux-mint` | logomark | monochrome | trademark |
+| `Longhorn` | `longhorn` | logomark | monochrome | trademark |
 | `Manjaro` | `manjaro` | logomark | monochrome | trademark |
 | `Microsoft` | `microsoft` | logo | monochrome | trademark |
 | `MicrosoftColor` | `microsoft-color` | logomark | fixed-color | trademark |
@@ -177,6 +179,7 @@ Raw metadata is available at `@techbykyle/svg-logo/metadata.json`. Every icon co
 | `OpenCodeMonochrome` | `opencode-monochrome` | logomark | monochrome | trademark |
 | `Opensource` | `open-source` | logo | monochrome | unknown |
 | `OpenSUSE` | `opensuse` | logomark | monochrome | trademark |
+| `PostgreSQL` | `postgresql` | logomark | fixed-color | trademark |
 | `Ranteater` | `ranteater` | emblem | fixed-color | project-owned |
 | `Reolink` | `reolink` | logo | monochrome | trademark |
 | `Samsung` | `samsung` | logo | monochrome | trademark |
