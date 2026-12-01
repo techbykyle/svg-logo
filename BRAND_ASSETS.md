@@ -28,6 +28,10 @@ The `Git` component uses Jason Long’s standalone Git logomark under CC BY 3.0.
 
 The `Go` component preserves the official blue wordmark’s original `0 0 207 78` view box, five vector paths, and fixed `#00acd7` fill. The Go name and logo are Google trademarks. [Go source SVG](https://go.dev/images/go-logo-blue.svg) · [Go trademark usage guidelines](https://go.dev/brand)
 
+## Google Play
+
+The `GooglePlay` component preserves the Google Play Store header icon’s original 40×40 view box and four colored vector paths. Google Play is a trademark of Google LLC. [Google Play Store header](https://play.google.com/store/games) · [Google Play brand guidelines](https://developer.android.com/distribute/marketing-tools/brand-guidelines#google-play)
+
 ## Helm
 
 The `Helm` component retains the official black wheel logo’s original 500×500 view box and all six paths, including the lettering, and inherits `currentColor`. CNCF distributes the artwork under the Linux Foundation’s trademark usage guidelines. [CNCF source SVG](https://raw.githubusercontent.com/cncf/artwork/main/projects/helm/icon/black/helm-icon-black.svg) · [Helm styleguide](https://docs.helm.sh/community/art/) · [CNCF artwork terms](https://github.com/cncf/artwork/blob/main/LICENSE.md)

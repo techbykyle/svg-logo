@@ -302,6 +302,18 @@
       "variant": "logo"
     },
     {
+      "exportName": "GooglePlay",
+      "fileName": "GooglePlay",
+      "slug": "google-play",
+      "title": "Google Play",
+      "source": "Google Play Store header — inline SVG; original 40×40 view box and four colored paths retained",
+      "sourceUrl": "https://play.google.com/store/games",
+      "guidelinesUrl": "https://developer.android.com/distribute/marketing-tools/brand-guidelines#google-play",
+      "assetLicense": "trademark",
+      "colorMode": "fixed-color",
+      "variant": "logomark"
+    },
+    {
       "exportName": "Grok",
       "fileName": "Grok",
       "slug": "grok",

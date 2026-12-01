@@ -155,6 +155,7 @@ Raw metadata is available at `@techbykyle/svg-logo/metadata.json`. Every icon co
 | `GLiNet` | `glinet` | logo | monochrome | trademark |
 | `Go` | `go` | wordmark | fixed-color | trademark |
 | `Google` | `google` | logo | monochrome | trademark |
+| `GooglePlay` | `google-play` | logomark | fixed-color | trademark |
 | `Grok` | `grok` | logomark | monochrome | trademark |
 | `GrokKFull` | `grok-full` | combination-mark | monochrome | trademark |
 | `Helm` | `helm` | logo | monochrome | trademark |
